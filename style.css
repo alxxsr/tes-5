@@ -1,0 +1,51 @@
+/* ---------- Halaman ---------- */
+body {
+    background-color: #fdf0f3;
+    color: #3d2c2e;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* ---------- Judul ---------- */
+h1 {
+    color: #b03060;
+    font-size: 40px;
+}
+
+h2 {
+    color: #b03060;
+    font-size: 26px;
+}
+
+h1, h2 {
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+#judul {
+    border-bottom: 3px solid #b03060;
+    padding-bottom: 10px;
+}
+
+/* ---------- Kartu ---------- */
+.kartu {
+    background-color: white;
+    width: 650px;
+    padding: 20px 30px;
+    border: 2px solid #b03060;
+    margin: 20px auto;
+    box-sizing: border-box;
+}
+
+p {
+    margin: 8px 0;
+}
+
+/* ---------- Foto ---------- */
+.foto {
+    display: block;
+    width: 250px;
+    margin: 0 auto 20px auto;
+    border: 3px solid #b03060;
+}
